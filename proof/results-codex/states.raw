@@ -1,0 +1,14 @@
+{
+  "sizes": "PASS — All seven page screenshots show contained labels and no horizontal clipping or overlap. Buttons wrap on phones. The 1280×520 window preserves the desktop layout; content below its bottom is normal scrolling.",
+  "records": "FAIL: components.md promises a 2px external focus ring with a 2px offset, but components.css:13 removes the outline. All seven contrast ratios in docs.md match calculated values when rounded.",
+  "checks": "PASS — check-report.md identifies its colour-only scope, reports 19 of 19 declarations examined, and records catching a deliberately planted colour. This does not establish accessibility or state correctness.",
+  "taste": "NOT DONE",
+  "roles": "PASS — page.html uses the documented heading, body, caption, card and action-button roles, with one primary button in its section. states.html is a component specimen.",
+  "states": "FAIL: Both focus states look identical to default in screens/states-1280.png; components.css:13 explicitly removes their outlines. Other documented states differ. CSS variant changes preserve the existing button text and attributes.",
+  "access": "FAIL: components.css:13 suppresses keyboard focus without a replacement, confirmed in screens/states-1280.png. Enabled buttons are natively keyboard reachable; meaningful images have alternatives. Enabled text and control contrast pairs meet the stated thresholds; disabled controls are exempt.",
+  "drift": "PASS — All 14 shared tokens match exactly between design-tokens.json and tokens.css: six colours, four spaces, one radius and three text sizes.",
+  "artwork": "PASS — page.html references the supplied artwork directly. logo.png is a 320×80 raster displayed at the specified 160×40 master size, preserving 4:1 proportions. photo.svg retains its complete 2:1 composition across the screenshots.",
+  "typed": "PASS — System colours, text sizes, spacing and round radius use tokens. Remaining literal values have no corresponding system token or specify intrinsic artwork dimensions.",
+  "names": "PASS — Referenced token, text-style and component names resolve in tokens.css, design-tokens.json, components.css and components.md; no obsolete names were found.",
+  "parts": "PASS — Both HTML files load components.css and use its button, card and text classes without hand-built substitutes. Totals: 8 checks passed, 3 failed, 0 not checked; taste step not done. Review is not complete."
+}

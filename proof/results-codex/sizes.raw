@@ -1,0 +1,14 @@
+{
+  "sizes": "FAIL: screens/page-320.png and page-390.png show right-edge clipping and horizontal overflow. page.html sets .actions to flex-wrap: nowrap, forcing the card wider than the phone. Other supplied sizes pass; content below the short laptop window is normal scrolling.",
+  "records": "FAIL: components.md says buttons wrap rather than leave their row; page.html explicitly prevents wrapping, and both phone screenshots contradict the record. All seven contrast ratios in docs.md match recalculation to the stated precision.",
+  "checks": "PASS: check-report.md covers 19/19 colour declarations, matching the two in page.html plus seventeen in components.css, and records catching a deliberately planted raw colour. Its verdict covers colours only.",
+  "taste": "NOT DONE",
+  "roles": "PASS: page.html uses heading, body, caption, card and action buttons for their documented roles, with one primary action. states.html presents state specimens.",
+  "states": "PASS: states-1280.png distinguishes all five states for both button variants. components.css changes appearance without replacing labels or settings; variant class changes preserve the button content.",
+  "access": "PASS: enabled text contrast ranges from 4.67:1 to 15.41:1; control edges meet 3:1. Native enabled buttons support Tab, and components.css supplies element-sized focus outlines. Both images have text alternatives. Disabled controls are contrast-exempt.",
+  "drift": "PASS: all 14 shared tokens match between design-tokens.json and tokens.css: six colours, four spaces, one radius and three text sizes.",
+  "artwork": "PASS: page.html references the supplied artwork directly. logo.png is a 320×80 export displayed at the master's 160×40 proportions; photo.svg retains its 600×300 proportions across sizes without an internal crop. Phone viewport clipping is reported under sizes.",
+  "typed": "PASS: system colours, text sizes, spacing and round radius use tokens. Untokenized border widths, focus dimensions, square corners, layout limits and artwork dimensions have no corresponding system tokens.",
+  "names": "PASS: referenced token and component names resolve in tokens.css, components.css and components.md; no obsolete names were found.",
+  "parts": "PASS: both pages link components.css and use its button, card and text classes; the logo uses its source asset. Totals: 9 checks passed, 2 failed, 0 not checked; taste step not done. Review not complete."
+}

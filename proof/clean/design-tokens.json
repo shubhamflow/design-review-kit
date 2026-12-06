@@ -1,0 +1,7 @@
+{
+  "_about": "The design side: the same tokens as exported from the design file's variables.",
+  "colour": { "ink": "#1C1B19", "paper": "#F6F2EA", "paper-deep": "#E9E1D2", "coral": "#E8603C", "coral-deep": "#E4572F", "ink-muted": "#5A574F" },
+  "space": { "space-8": 8, "space-16": 16, "space-24": 24, "space-32": 32 },
+  "radius": { "radius-round": 999 },
+  "text": { "text-body": 16, "text-caption": 14, "text-heading": 28 }
+}

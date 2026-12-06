@@ -1,0 +1,28 @@
+codex: clean sample
+   sizes    PASS         PASS: All seven page screenshots show contained labels and no horizontal clipping or overlap. The 1280×520 vie
+   records  PASS         PASS: All seven contrast ratios in docs.md:6–12 match calculations rounded to one decimal. Spacing, component 
+   checks   PASS         PASS: check-report.md reports all 19 colour declarations and a caught planted fault. The source contains 19 co
+   taste    NOT          NOT DONE
+   roles    PASS         PASS: page.html uses heading, body, caption, card and action colours as documented, with one primary button. s
+   states   PASS         PASS: states-1280.png distinguishes all five states for both variants. components.css changes presentation thr
+   access   PASS         PASS: Active text contrast ranges from 4.67:1 to 15.41:1; primary edges reach 3.05:1 or better. Native enabled
+   drift    PASS         PASS: All 14 tokens match between design-tokens.json and tokens.css, including six colours, four spaces, one r
+   artwork  PASS         PASS: page.html uses the supplied artwork directly. The 320×80 logo renders at its master's 160×40 size and 4:
+   typed    PASS         PASS: System colours, text sizes, spacing and round radius use tokens. Remaining literals have no correspondin
+   names    PASS         PASS: All referenced token and component names resolve in tokens.css, components.css and components.md; no obs
+   parts    PASS         PASS: Both pages link components.css and use its button, card and text styles without hand-built duplicates. T
+
+codex: each fault copy
+   sizes    own check FAIL         PROVEN   other checks failing: ['records']
+   records  own check FAIL         PROVEN   other checks failing: none
+   checks   own check FAIL         PROVEN   other checks failing: none
+   roles    own check FAIL         PROVEN   other checks failing: none
+   states   own check FAIL         PROVEN   other checks failing: ['records', 'access']
+   access   own check FAIL         PROVEN   other checks failing: none
+   drift    own check FAIL         PROVEN   other checks failing: ['records']
+   artwork  own check FAIL         PROVEN   other checks failing: none
+   typed    own check FAIL         PROVEN   other checks failing: ['checks']
+   names    own check FAIL         PROVEN   other checks failing: ['records', 'checks', 'roles']
+   parts    own check FAIL         PROVEN   other checks failing: ['checks']
+
+codex: 11 of 11 checks proven · clean sample not passing: none · false alarms on fault copies: 9

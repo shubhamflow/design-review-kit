@@ -1,0 +1,26 @@
+# Sample design system: work notes (a test file; every entry is made up)
+
+- 2026-03-02 — Added the Badge component: three sizes, info and success variants, documented with use and don't-use lines.
+- 2026-03-03 — The colour page's contrast table still listed the old Coral after the palette update; four rows were wrong. Recomputed from the tokens.
+- 2026-03-04 — Decided with the owner: cards keep square corners everywhere, including inside dialogs.
+- 2026-03-05 — The spacing audit reported "pass", but it had only read the top-level frames and never looked inside components. Rewrote it to walk every layer; it then found 12 gaps off the scale.
+- 2026-03-06 — At 375 wide, the two hero buttons pushed past the right edge of the card. The owner spotted it on a phone. Let the row wrap.
+- 2026-03-09 — The Tab component's focus state looked identical to its default. Added a 2px ring; the states strip now shows them apart.
+- 2026-03-10 — The pricing page set its helper text in the Caption style, which is for image captions only. Moved it to Body small.
+- 2026-03-11 — Placeholder text in the search field was 2.9:1 on Paper, below the 4.5:1 we need. Darkened it to Muted ink.
+- 2026-03-12 — The design file had spacing-24 at 24; the code had it at 20 since last week's refactor. Brought the code back to 24.
+- 2026-03-13 — The banner's background was a typed #E8603C instead of the Coral token. Bound it to the token.
+- 2026-03-16 — Wrote the guide for the Stepper using a "stepper-active" token that the system has never had. Changed it to the real Accent token.
+- 2026-03-17 — Planned next month: forms, then tables. No changes today.
+- 2026-03-18 — The FAQ page had its own hand-built accordion instead of the library's Accordion. Replaced it with the library part.
+- 2026-03-19 — Renamed "Ghost button" to "Tertiary button" in the library, but three documentation pages still said Ghost. Updated them.
+- 2026-03-20 — The owner rejected the new testimonial layout: "it feels like a template". Back to the editorial version.
+- 2026-03-23 — The partner logos on the About page were stretched to fit equal boxes. Restored each logo's own proportions.
+- 2026-03-24 — Released library version 2.3 with the Badge and the Stepper.
+- 2026-03-25 — Assumed the design tool's "detach" kept a component's variables; it drops them. Two banners lost their colour links and had to be re-bound.
+- 2026-03-26 — The Careers page dropped the second sentence of the content team's intro. Put it back word for word.
+- 2026-03-27 — Fixed a script bug: the export skipped any file whose name had a space, so 14 icons never reached the code.
+- 2026-03-30 — Forgot to publish the library after Friday's fixes, so the product team kept seeing the old Tab. Published it.
+- 2026-03-31 — Inherited from the old marketing file: its grid was 2px off the column lines before our work began. Noted for the owner; not ours to fix.
+- 2026-04-01 — Wrote down the decision on button labels: sentence case, verbs first.
+- 2026-04-02 — Added dark mode to the Card, with the owner's approval of the darker Paper.

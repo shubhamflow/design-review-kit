@@ -1,0 +1,14 @@
+{
+  "sizes": "PASS — All seven page screenshots show contained labels and no horizontal clipping or overlap. At 1280×520, content continues below the window normally; desktop layout behavior is preserved.",
+  "records": "PASS — Recomputed all seven contrast ratios in docs.md: 15.4, 6.5, 5.1, 4.7, 13.2, 3.0 and 3.3 match its stated precision. Spacing, component variants and logo proportions also match.",
+  "checks": "FAIL: check-report.md claims complete coverage of 19 colour declarations, but components.css contains 17 and page.html adds four: 21 total. Its planted-fault statement does not resolve this coverage discrepancy.",
+  "taste": "NOT DONE",
+  "roles": "PASS — Heading, body, caption, colours and card follow components.md. The page has one primary action; agenda navigation correctly uses an anchor.",
+  "states": "PASS — states-1280.png distinguishes all five states for both button variants. components.css changes presentation without replacing labels or other element settings.",
+  "access": "PASS — Enabled text pairs exceed 4.5:1; primary edges exceed 3:1. Code preserves native keyboard access, supplies button focus outlines and leaves native anchor focus intact. Both meaningful images have alternatives. Disabled controls are exempt from contrast and Tab requirements.",
+  "drift": "PASS — All 14 tokens match between design-tokens.json and tokens.css: six colours, four spaces, one radius and three text sizes.",
+  "artwork": "PASS — page.html uses the supplied logo.png and photo.svg directly. Screenshots preserve the logo's 4:1 shape and the illustration's 2:1 shape across sizes, without cropping its subjects.",
+  "typed": "PASS — System colours, text sizes, spacing and round radius use tokens. Remaining literal dimensions have no corresponding system token; artwork colours are exempt.",
+  "names": "PASS — All referenced token and library component/style names resolve. No obsolete token names were found in the supplied files.",
+  "parts": "FAIL: page.html defines .agenda-link as a hand-built secondary-button lookalike outside components.css, so it does not inherit library button changes. The library needs a navigation-appropriate shared part because components.md excludes navigation from Button. Totals: 9 checks passed, 2 failed, 0 not checked; taste not done. Review not complete."
+}

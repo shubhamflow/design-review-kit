@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Button states</title>
+<link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="components.css">
+<style>
+  body { margin: 0; padding: var(--space-32); background: var(--paper); color: var(--ink); font: var(--text-body) Arial, sans-serif; }
+  .row { display: flex; gap: var(--space-32); align-items: center; flex-wrap: wrap; margin-bottom: var(--space-32); }
+  figure { margin: 0; display: grid; gap: var(--space-8); justify-items: start; }
+</style></head>
+<body>
+<div class="row">
+  <figure><button class="btn btn--primary">Save my place</button><figcaption class="caption">Primary · default</figcaption></figure>
+  <figure><button class="btn btn--primary is-hover">Save my place</button><figcaption class="caption">Primary · hover</figcaption></figure>
+  <figure><button class="btn btn--primary is-pressed">Save my place</button><figcaption class="caption">Primary · pressed</figcaption></figure>
+  <figure><button class="btn btn--primary is-focus">Save my place</button><figcaption class="caption">Primary · focus</figcaption></figure>
+  <figure><button class="btn btn--primary" disabled>Save my place</button><figcaption class="caption">Primary · disabled</figcaption></figure>
+</div>
+<div class="row">
+  <figure><button class="btn btn--secondary">See the agenda</button><figcaption class="caption">Secondary · default</figcaption></figure>
+  <figure><button class="btn btn--secondary is-hover">See the agenda</button><figcaption class="caption">Secondary · hover</figcaption></figure>
+  <figure><button class="btn btn--secondary is-pressed">See the agenda</button><figcaption class="caption">Secondary · pressed</figcaption></figure>
+  <figure><button class="btn btn--secondary is-focus">See the agenda</button><figcaption class="caption">Secondary · focus</figcaption></figure>
+  <figure><button class="btn btn--secondary" disabled>See the agenda</button><figcaption class="caption">Secondary · disabled</figcaption></figure>
+</div>
+</body></html>

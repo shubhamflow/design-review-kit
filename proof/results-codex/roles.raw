@@ -1,0 +1,14 @@
+{
+  "sizes": "PASS: All seven page screenshots keep labels inside controls without overlap or horizontal clipping. At 1280×520, content continues below the fold normally; layout behavior matches desktop.",
+  "records": "PASS: All seven contrast ratios in docs.md:6–12 match recalculation at the stated precision. Spacing, typography, component inventory and logo proportions also match.",
+  "checks": "PASS: check-report.md identifies 19/19 colour declarations, matching the two in page.html and seventeen in components.css, and records catching a deliberately planted colour fault.",
+  "taste": "NOT DONE",
+  "roles": "FAIL: page.html:22–23 uses two primary buttons in one section, violating components.md:7, which permits one.",
+  "states": "PASS: states-1280.png shows five distinct states for each button variant. components.css:6–14 changes presentation without replacing labels or settings.",
+  "access": "PASS: Active text contrast is at least 4.67:1; primary edges reach 3.05:1 and 3.30:1. Native enabled buttons are keyboard-focusable with element-sized focus outlines; both meaningful images have alternatives. Disabled controls are contrast-exempt. Keyboard behavior assessed from code.",
+  "drift": "PASS: All 14 shared tokens match between design-tokens.json and tokens.css, including six colours, four spaces, radius and three text sizes.",
+  "artwork": "PASS: page.html references the supplied artwork directly. The 320×80 logo asset renders at its master's 160×40 proportions; photo.svg retains its complete 2:1 composition across screenshot sizes.",
+  "typed": "PASS: System colours, text sizes, spacing and round radius use tokens. Remaining literal dimensions have no corresponding system token; artwork colours are exempt.",
+  "names": "PASS: Every referenced token, text style and component name exists in the supplied system; no obsolete names were found.",
+  "parts": "PASS: Both pages use components.css for library parts without hand-built substitutes. Totals: 10 checks passed, 1 failed, 0 not checked; taste not done. Review is not complete."
+}

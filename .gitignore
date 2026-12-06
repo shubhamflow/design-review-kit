@@ -1,0 +1,8 @@
+proof/faults/
+proof/clean/screens/
+*.log
+*.err
+node_modules/
+.DS_Store
+runs.txt
+log-*.txt

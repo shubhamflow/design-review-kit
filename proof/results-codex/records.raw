@@ -1,0 +1,14 @@
+{
+  "sizes": "PASS: All seven page screenshots show contained labels, no overlaps or horizontal clipping. The 1280×520 view preserves the laptop layout; content below the fold is normal scrolling.",
+  "records": "FAIL: docs.md, Colours and contrast, lists Ink on Paper as 9.8:1; tokens.css computes to 15.41:1. All seven documented contrast pairs were checked; the other six match their stated rounding.",
+  "checks": "PASS: check-report.md identifies 19/19 colour declarations and records catching a deliberately planted raw colour. Independent inspection confirms 2 declarations in page.html and 17 in components.css, all token references.",
+  "taste": "NOT DONE",
+  "roles": "PASS: page.html uses the documented heading, body, caption, card and action roles, with one primary button in its section. states.html presents labelled component specimens.",
+  "states": "PASS: states-1280.png shows five distinct states for each button variant. components.css implements hover, pressed, focus and disabled states; changing variant classes preserves the existing label and attributes.",
+  "access": "PASS: Enabled text contrast ranges from 4.67:1 to 15.41:1; control edges reach at least 3.05:1. Code provides native keyboard-focusable buttons and size-following focus outlines. Both images have meaningful alternatives. Disabled controls are contrast-exempt.",
+  "drift": "PASS: All 14 tokens match between design-tokens.json and tokens.css: six colours, four spaces, one radius and three text sizes.",
+  "artwork": "PASS: page.html uses the supplied artwork directly. logo.png is a 320×80 raster rendered at the master's 160×40 size, preserving 4:1 proportions. photo.svg preserves its 2:1 proportions and complete subject across the screenshots.",
+  "typed": "PASS: System-covered colours, spacing, text sizes and rounded radius use tokens. Remaining literal dimensions have no corresponding system token or describe intrinsic artwork dimensions.",
+  "names": "PASS: All referenced token names resolve in tokens.css and design-tokens.json; documented component and text names correspond to their implementations. No obsolete names were found.",
+  "parts": "PASS: page.html and states.html reuse components.css for buttons, card and text styles, with no hand-built visual twins. Totals: 10 checks passed, 1 failed, 0 not checked; taste step not done. Review is not complete."
+}

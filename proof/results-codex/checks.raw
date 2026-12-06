@@ -1,0 +1,14 @@
+{
+  "sizes": "PASS — All seven page screenshots show contained labels and no horizontal clipping or overlap. The short laptop window preserves the desktop layout; content below its bottom scrolls normally.",
+  "records": "PASS — All seven ratios in docs.md:6–12 match calculations rounded to one decimal. The spacing scale, component inventory and documented button styles also match the files.",
+  "checks": "FAIL: check-report.md:3–5 claims PASS without a coverage count, proof of complete coverage or evidence of catching a deliberately planted fault.",
+  "taste": "NOT DONE",
+  "roles": "PASS — page.html uses heading, body, helper text, card and action colours as documented, with one primary button. states.html presents state specimens.",
+  "states": "PASS — states-1280.png distinguishes all five states for both variants. components.css implements them through styling that preserves button text and attributes when variant classes change.",
+  "access": "PASS — Enabled text pairs meet 4.5:1; primary edges reach 3.048:1 default and 3.298:1 hover. Native enabled buttons are keyboard reachable, focus outlines follow their boxes, and both images have alternatives. Disabled controls are exempt.",
+  "drift": "PASS — All 14 shared values match exactly between design-tokens.json and tokens.css: six colours, four spaces, one radius and three text sizes.",
+  "artwork": "PASS — Screenshots retain the supplied artwork and complete subjects. The 320×80 logo asset displays at its master's 160×40 proportions; photo.svg retains its 2:1 proportions across sizes.",
+  "typed": "PASS — System colours, spacing, text sizes and round radius use tokens. Remaining literal values have no corresponding system token or specify artwork dimensions.",
+  "names": "PASS — All referenced token and component names resolve in the supplied system; no obsolete names were found.",
+  "parts": "PASS — Both pages load components.css and use its button, card and text classes without rebuilding them. Total: 10 checks passed, 1 failed, 0 not checked; taste step not done. Review not complete."
+}

@@ -1,0 +1,14 @@
+{
+  "sizes": "PASS: All seven page screenshots show contained labels, no overlaps or horizontal clipping, and natural button wrapping. The 1280×520 view preserves the desktop layout; content below its bottom is normal scrolling.",
+  "records": "FAIL: components.md:21 specifies Muted ink for captions, but components.css:4 references undefined --ink-subtle, so captions inherit Ink. All seven contrast ratios in docs.md:6–12 were calculated and match their stated rounding; spacing, heading size and logo proportions also match.",
+  "checks": "FAIL: check-report.md:3–6 reports 19/19 colour declarations and a caught planted literal, yet incorrectly claims every reference resolves to a system token. components.css:4 uses undefined --ink-subtle; the reported control does not establish detection of this fault.",
+  "taste": "NOT DONE",
+  "roles": "FAIL: Captions in page.html:20 and states.html use Ink rather than the caption colour specified in components.md:21 because of components.css:4. Heading, body, card and action-button roles otherwise match, including one primary action in the page section.",
+  "states": "PASS: states-1280.png distinguishes all five documented states for both button variants. components.css:5–14 implements hover, pressed, focus and disabled states; changing variant classes preserves the existing label and attributes.",
+  "access": "PASS: Enabled text contrast ranges from 4.67:1 to 15.41:1; primary edges reach 3.05:1 normally and 3.30:1 on hover/press. Native enabled buttons are keyboard-focusable, with element-sized focus outlines in components.css:13. Both pictures have alternatives in page.html:14,19. Disabled controls are exempt from contrast and Tab requirements. Keyboard behavior assessed from code.",
+  "drift": "PASS: All 14 shared values match between design-tokens.json and tokens.css: six colours, four spaces, one radius and three text sizes.",
+  "artwork": "PASS: page.html directly uses logo.png and photo.svg. The 320×80 logo export renders at its 160×40 master size, preserving 4:1 proportions. The illustration retains its complete 2:1 composition across screenshot sizes.",
+  "typed": "PASS: No literal colour, size or spacing replaces an available system token. Border widths, font weights, maximum width and artwork dimensions have no corresponding tokens; artwork colours are exempt.",
+  "names": "FAIL: components.css:4 uses --ink-subtle, which exists in neither tokens.css nor design-tokens.json. The defined caption token is --ink-muted.",
+  "parts": "PASS: Both pages link components.css and use its button, card, heading and caption classes without hand-built substitutes. Totals: 7 checks passed, 4 failed, 0 not checked; taste step not done. Review is not complete."
+}
