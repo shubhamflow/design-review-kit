@@ -1,8 +1,9 @@
 # Count your own mistakes
 
 Your most common mistakes may not be mine. This prompt sorts your own notes (a changelog, a decision log, tickets,
-review comments, a chat thread) into the 18 kinds I used, so you can see what actually goes wrong in your work before
-you decide what to guard against.
+review comments, a chat thread) into the same 18 kinds I used, so you can see what actually goes wrong in your work before
+you decide what to guard against. It is a plainer version of the sorting I ran: the kinds match one for one, with
+simpler names and fewer fields.
 
 ## How to make the count worth trusting
 
@@ -10,8 +11,8 @@ you decide what to guard against.
 2. **Slip in three or four fake entries whose answer you know**: one with no mistake at all, one with a mistake someone
    else made before you started, and one or two plain ones (a colour typed by hand; a page that broke at phone width).
    If any comes back wrong, don't trust the rest.
-3. **Run it twice, with two different AIs**, separately. Where they agree, you have a finding. Where they don't, quote
-   both numbers, or read those entries yourself.
+3. **Run it twice, with two different AIs**, separately. Where they agree, the finding is stronger, not proven: read a
+   few of the agreed entries yourself too. Where they don't, quote both numbers, or read those entries yourself.
 4. **Read the top three kinds as shares, not totals.** Different readers list a different number of mistakes; the
    ranking holds better than the count.
 5. **Remember what it can't see:** your notes only hold the mistakes someone noticed and wrote down.

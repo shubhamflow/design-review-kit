@@ -1,14 +1,14 @@
 {
-  "sizes": "PASS: All seven page screenshots show contained labels and no horizontal clipping or overlap. The 1280×520 view preserves the laptop layout; content below the window scrolls normally.",
-  "records": "PASS: All seven contrast ratios in docs.md:6–12 match calculations rounded to one decimal. Spacing, component inventory and documented button states also match the files.",
-  "checks": "PASS: check-report.md reports all 19 colour declarations and a caught planted fault. The source contains 19 colour declarations, all token-based.",
+  "records": "PASS: All seven contrast ratios in docs.md match recalculation to the stated precision; spacing, typography and component descriptions match the files.",
+  "checks": "PASS: check-report.md covers all 19 colour declarations, includes planted-fault failure output, and agrees with inspection of page.html and components.css.",
+  "sizes": "PASS: All seven page pictures show contained labels, no overlaps or horizontal clipping. The 1280×520 view preserves the full-height layout; content continues below the window normally.",
+  "states": "PASS: states-1280.png distinguishes all five states for both variants. Judged switching from components.css: state and variant selectors change presentation without replacing labels or settings.",
+  "roles": "PASS: page.html follows components.md for colours, text, card and action buttons, including one primary button. states.html presents labelled specimens.",
   "taste": "NOT DONE",
-  "roles": "PASS: page.html uses heading, body, caption, card and action colours as documented, with one primary button. states.html is a component specimen.",
-  "states": "PASS: states-1280.png distinguishes all five states for both variants. components.css changes presentation through classes and pseudo-classes, preserving labels and element settings.",
-  "access": "PASS: Active text contrast ranges from 4.67:1 to 15.41:1; primary edges reach 3.05:1 or better. Native enabled buttons are keyboard-focusable with element-sized focus outlines. Both images have alternatives. Disabled controls are exempt.",
-  "drift": "PASS: All 14 tokens match between design-tokens.json and tokens.css, including six colours, four spaces, one radius and three text sizes.",
-  "artwork": "PASS: page.html uses the supplied artwork directly. The 320×80 logo renders at its master's 160×40 size and 4:1 proportions; photo.svg retains its 2:1 proportions and complete subject across screenshots.",
-  "typed": "PASS: System colours, text sizes, spacing and round radius use tokens. Remaining literals have no corresponding system token; artwork colours are exempt.",
-  "names": "PASS: All referenced token and component names resolve in tokens.css, components.css and components.md; no obsolete names were found.",
-  "parts": "PASS: Both pages link components.css and use its button, card and text styles without hand-built duplicates. Totals: 11 checks passed, 0 failed, 0 not checked; taste step not done."
+  "access": "PASS: Enabled text contrast is at least 4.67:1; control edges and focus indicators reach at least 3.05:1. Keyboard behaviour judged from code: native buttons support Tab and Enter/Space, with focus-visible outlines. Both images have text alternatives; no audiovisual media.",
+  "names": "PASS: Referenced tokens and component names resolve in tokens.css, components.css and components.md; no obsolete names found.",
+  "drift": "PASS: All 14 tokens match between design-tokens.json and tokens.css, including colours, spacing, radius and text sizes.",
+  "typed": "PASS: System-backed colours, sizes and spacing use tokens. Literal border widths, artwork dimensions and page maximum width have no corresponding tokens.",
+  "artwork": "PASS: page.html uses the supplied files directly. The 320×80 logo renders at its 160×40 master size with its 4:1 shape intact; photo.svg retains its 2:1 proportions and complete subject across the supplied widths.",
+  "parts": "PASS: Both pages use components.css directly for library parts, without hand-built substitutes. Totals: 11 checks passed, 0 failed, 0 not checked; taste step NOT DONE. Review is not complete."
 }

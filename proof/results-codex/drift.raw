@@ -1,14 +1,14 @@
 {
-  "sizes": "PASS: All seven page screenshots show contained labels, no overlaps or horizontal clipping, and appropriate button wrapping. At 1280×520, the desktop layout continues below the fold normally.",
-  "records": "FAIL: docs.md:15 states spacing is 8, 16, 24, 32 with nothing between, but tokens.css:11 defines --space-24 as 20px. All seven documented contrast ratios were also measured and match their stated rounding.",
-  "checks": "PASS: check-report.md identifies 19/19 colour declarations and records catching a planted hand-typed colour. The scope reconciles to 2 declarations in page.html and 17 in components.css.",
+  "records": "FAIL: docs.md states spacing is 8, 16, 24, 32 with nothing between, but tokens.css defines --space-24 as 20px. All seven documented contrast ratios were measured and match their stated rounding.",
+  "checks": "PASS: check-report.md covers all 19 colour declarations in page.html and components.css, includes the planted-fault failure output, and matches the inspected code. Its verdict covers token use only.",
+  "sizes": "PASS: All seven page screenshots inspected. Labels fit, buttons wrap, and nothing overlaps or clips horizontally. The 1280x520 layout matches the full-height 1280 layout; content continuing below the viewport is normal.",
+  "states": "PASS: states-1280.png shows distinct default, hover, pressed, focus and disabled appearances for both variants. Variant preservation assessed from components.css: switching classes changes styling without replacing labels or settings.",
+  "roles": "PASS: page.html uses the documented heading, body, caption, card and button roles, with one primary action in its section. states.html presents component specimens.",
   "taste": "NOT DONE",
-  "roles": "PASS: page.html uses the documented heading, body, helper caption, task card and action-button roles, with one primary button. states.html presents state specimens.",
-  "states": "PASS: states-1280.png distinguishes all five states for both button variants. components.css changes presentation without replacing labels or settings; variant preservation is judged from code.",
-  "access": "PASS: Text contrast ranges from 4.67:1 to 15.41:1; active control boundaries meet 3:1. Native buttons support keyboard focus, with a size-following focus outline. Both pictures have text alternatives. Disabled controls are contrast-exempt.",
-  "drift": "FAIL: tokens.css:11 sets --space-24 to 20px, while design-tokens.json exports 24. All 14 shared tokens were compared; the other 13 match.",
-  "artwork": "PASS: page.html references the supplied artwork directly. The 320×80 logo asset renders at its master's 160×40 proportions; photo.svg retains its 600×300 proportions and complete subject across the screenshots.",
-  "typed": "PASS: System-covered colours, text sizes, spacing and rounding use tokens. Untokenized border widths, weights, page maximum width and artwork dimensions fall within the stated exceptions.",
-  "names": "PASS: Referenced token, text-style and component names exist in tokens.css and components.md. No obsolete names were found.",
-  "parts": "PASS: Both pages link components.css and use its component classes without hand-built replacements. Totals: 9 checks passed, 2 failed, 0 not checked; taste step not done. Review is not complete."
+  "access": "PASS: Enabled text contrast ranges from 4.674:1 to 15.414:1; control edges and indicators meet 3:1. Keyboard reach and native button activation assessed from HTML, with focus-visible styling in components.css. Both images have text alternatives; no audio or video is present.",
+  "names": "PASS: Token references and component names in the code and documentation resolve to the supplied system. No obsolete names were found.",
+  "drift": "FAIL: Comparing all 14 shared tokens found one mismatch: design-tokens.json exports space-24 as 24, while tokens.css defines --space-24 as 20px. The other 13 match.",
+  "typed": "PASS: Colours, text sizes and spacing reference system tokens. Literal border widths, focus offsets, artwork dimensions and page maximum width have no corresponding tokens in this system.",
+  "artwork": "PASS: page.html uses the supplied artwork directly. logo.png is 320x80, a proportional 2x rendition of the stated 160x40 master, displayed at 160x40. photo.svg retains its 2:1 proportions and complete subject across the supplied sizes.",
+  "parts": "PASS: Both pages link components.css and use its button, heading, caption and card classes where applicable; no lookalike replacements were found. Totals: 9 checks passed, 2 failed, 0 not checked; taste not done. Review requirements remain unmet."
 }

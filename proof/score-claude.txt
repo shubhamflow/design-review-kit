@@ -1,16 +1,16 @@
 claude: clean sample
-   sizes    PASS         PASS — checked screens/page-320, 390, 768, 1280, 1280x520, 1440, 1920: labels ('Save my place', 'See the agend
-   records  PASS         PASS — checked docs.md's 7 contrast rows by computing WCAG relative luminance from the hex values in tokens.cs
-   checks   PASS         PASS — check-report.md states it looked at 19 of 19 colour declarations in page.html's own styles and componen
-   taste    NOT          NOT DONE — no record anywhere in docs.md, components.md or check-report.md of anyone with taste authority havi
-   roles    PASS         PASS — the page title uses the heading style on the h1 (not a lower-level style misapplied, the exact mistake 
-   states   PASS         PASS — states-1280.png shows default, hover, pressed, focus and disabled for both primary and secondary with n
-   access   PASS         PASS — every text/background pair in the system clears its threshold: Ink/Paper 15.4:1, Muted ink/Paper 6.5:1,
-   drift    PASS         PASS — compared every value design-tokens.json holds against tokens.css: ink #1C1B19, paper #F6F2EA, paper-dee
-   artwork  PASS         PASS — logo.png is used at width=160 height=40 in page.html and in every screens/ capture, matching its stated
-   typed    PASS         PASS — page.html and states.html's inline styles and components.css use var(--token) for every colour, spacing
-   names    PASS         PASS — every --token referenced in components.css, page.html and states.html (ink, paper, paper-deep, coral, c
-   parts    PASS         PASS — the only button-like and card-like elements on the page (section.card, h1.heading, button.btn.btn--prim
+   records  PASS         PASS: checked docs.md's contrast table against the actual hex values in tokens.css — Ink/Paper 15.4:1, Muted i
+   checks   PASS         PASS: check-report.md states its scope (every colour declaration in page.html and components.css) and count (1
+   sizes    PASS         PASS: at 320, 390, 768, 1280, 1440 and 1920 the heading, body text, photo, caption and both buttons stay insid
+   states   PASS         PASS: states-1280.png shows default, hover (deepened fill + underline), pressed (inset ink ring, no underline)
+   roles    PASS         PASS: page.html places exactly one primary and one secondary button in the one card (section), matching the "o
+   taste    NOT          NOT DONE: no file in the folder records that the person whose taste decides has seen the page at full size, on
+   access   PASS         PASS: all checked text/edge pairs clear their thresholds — button label ink-on-coral 5.1:1 and ink-on-coral-de
+   names    PASS         PASS: every name used in page.html, states.html, components.css and components.md (ink, paper, paper-deep, cor
+   drift    PASS         PASS: compared all 14 shared values between design-tokens.json and tokens.css — ink, paper, paper-deep, coral,
+   typed    PASS         PASS: no colour, spacing or text-size literal is used in components.css or page.html/states.html where the sys
+   artwork  PASS         PASS: logo.png is used in page.html at width=160 height=40, its stated 4-wide-to-1-high master shape, unscaled
+   parts    PASS         PASS: every heading, card, caption and button in page.html and states.html carries the library's own class (.h
 
 claude: each fault copy
    sizes    own check FAIL         PROVEN   other checks failing: none
@@ -25,4 +25,4 @@ claude: each fault copy
    names    own check FAIL         PROVEN   other checks failing: ['records', 'checks']
    parts    own check FAIL         PROVEN   other checks failing: ['checks']
 
-claude: 11 of 11 checks proven · clean sample not passing: none · false alarms on fault copies: 8
+claude: 11 of 11 checks proven · clean sample not passing: none · other checks also failing on fault copies: 8

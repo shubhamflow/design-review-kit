@@ -1,14 +1,14 @@
 {
-  "sizes": "PASS — All seven page screenshots show contained labels, no overlap or horizontal clipping, and wrapping buttons on phones. The 1280×520 view preserves the laptop layout; content below the window is normal scrolling.",
-  "records": "PASS — All seven contrast ratios in docs.md:6–12 match recalculation to the stated precision; spacing, component inventory and documented button states also match the files.",
-  "checks": "PASS — check-report.md:3–4 reports all 19 colour declarations and a caught planted fault. The stated denominator matches page.html and components.css.",
+  "records": "PASS: All seven contrast ratios in docs.md match independent calculations to the stated precision; spacing, text sizes and button-state descriptions match tokens.css and components.css.",
+  "checks": "PASS: check-report.md covers all 19 colour declarations: 2 in page.html and 17 in components.css. It includes planted-fault failure output, and its token-only verdict matches the source.",
+  "sizes": "PASS: All seven page screenshots reviewed. Labels fit, buttons wrap, and no horizontal clipping or overlap appears. The 1280×520 view preserves the full-height layout; content below the fold is normal.",
+  "states": "PASS: states-1280.png distinguishes all five states for both button variants. Preservation of labels and settings was judged from components.css: state and variant rules change presentation without replacing content.",
+  "roles": "PASS: page.html uses heading, body, caption, card and action styles for their documented purposes, with one primary button in its section. states.html is a labelled state specimen.",
   "taste": "NOT DONE",
-  "roles": "PASS — Heading, body, helper text, colours and card match their documented roles. page.html has one primary action; states.html displays labelled specimens.",
-  "states": "PASS — states-1280.png shows five distinct states per button variant. components.css:8–14 implements them; changing variant/state classes preserves the element's text and attributes.",
-  "access": "PASS — Active text contrasts range from 4.67:1 to 15.41:1; primary edges reach 3.05:1 and 3.30:1. Native enabled buttons are keyboard-focusable with element-sized focus outlines; both images have alternatives. Disabled specimens are exempt from contrast and Tab requirements.",
-  "drift": "PASS — All 14 shared tokens match exactly between design-tokens.json and tokens.css, accounting for CSS pixel units.",
-  "artwork": "FAIL: page.html:14 forces logo.png to 160×64 instead of its master proportions, 160×40. The source raster is 320×80, also 4:1; every page screenshot visibly distorts it. photo.svg retains its 2:1 proportions and complete subject across sizes.",
-  "typed": "PASS — Colours, text sizes, spacing and round radius use available tokens. Untokenized border widths, square corners and page maximum width have no corresponding system tokens; artwork colours are exempt.",
-  "names": "PASS — All referenced token names resolve in tokens.css; documented components and text styles correspond to the library. No obsolete names were found.",
-  "parts": "PASS — Both pages load components.css and use its button, card and text classes without hand-built substitutes. Total: 10 checks passed, 1 failed, 0 not checked; taste not done. Review incomplete."
+  "access": "PASS: Enabled text contrast is at least 4.67:1; control edges at least 3.048:1; focus rings exceed 3:1. Keyboard reach, native button activation and focus were judged from HTML/CSS, not exercised live. Both pictures have text alternatives; no audiovisual media is present.",
+  "names": "PASS: All 14 referenced token names exist; component and state classes resolve to components.css. No obsolete names or recorded renames were found.",
+  "drift": "PASS: All 14 tokens match between design-tokens.json and tokens.css: six colours, four spaces, one radius and three text sizes.",
+  "typed": "PASS: Colours, spacing, text sizes and rounded corners use available tokens. Other literals have no corresponding system token; artwork colours are exempt.",
+  "artwork": "FAIL: page.html:14 renders logo.png at 160×64 instead of the master's 160×40 proportions. The supplied PNG is 320×80, also 4:1; every page screenshot shows the distortion. photo.svg retains its 2:1 proportions and complete subject across sizes.",
+  "parts": "PASS: Both HTML files link components.css and use its card, heading, caption and button classes without hand-built substitutes. Totals: 10 checks passed, 1 failed, 0 not checked; taste NOT DONE. Review is not done. Nothing changed; no observations logged."
 }

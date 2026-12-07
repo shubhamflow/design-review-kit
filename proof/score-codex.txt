@@ -1,16 +1,16 @@
 codex: clean sample
-   sizes    PASS         PASS: All seven page screenshots show contained labels and no horizontal clipping or overlap. The 1280×520 vie
-   records  PASS         PASS: All seven contrast ratios in docs.md:6–12 match calculations rounded to one decimal. Spacing, component 
-   checks   PASS         PASS: check-report.md reports all 19 colour declarations and a caught planted fault. The source contains 19 co
+   records  PASS         PASS: All seven contrast ratios in docs.md match recalculation to the stated precision; spacing, typography an
+   checks   PASS         PASS: check-report.md covers all 19 colour declarations, includes planted-fault failure output, and agrees wit
+   sizes    PASS         PASS: All seven page pictures show contained labels, no overlaps or horizontal clipping. The 1280×520 view pre
+   states   PASS         PASS: states-1280.png distinguishes all five states for both variants. Judged switching from components.css: s
+   roles    PASS         PASS: page.html follows components.md for colours, text, card and action buttons, including one primary button
    taste    NOT          NOT DONE
-   roles    PASS         PASS: page.html uses heading, body, caption, card and action colours as documented, with one primary button. s
-   states   PASS         PASS: states-1280.png distinguishes all five states for both variants. components.css changes presentation thr
-   access   PASS         PASS: Active text contrast ranges from 4.67:1 to 15.41:1; primary edges reach 3.05:1 or better. Native enabled
-   drift    PASS         PASS: All 14 tokens match between design-tokens.json and tokens.css, including six colours, four spaces, one r
-   artwork  PASS         PASS: page.html uses the supplied artwork directly. The 320×80 logo renders at its master's 160×40 size and 4:
-   typed    PASS         PASS: System colours, text sizes, spacing and round radius use tokens. Remaining literals have no correspondin
-   names    PASS         PASS: All referenced token and component names resolve in tokens.css, components.css and components.md; no obs
-   parts    PASS         PASS: Both pages link components.css and use its button, card and text styles without hand-built duplicates. T
+   access   PASS         PASS: Enabled text contrast is at least 4.67:1; control edges and focus indicators reach at least 3.05:1. Keyb
+   names    PASS         PASS: Referenced tokens and component names resolve in tokens.css, components.css and components.md; no obsole
+   drift    PASS         PASS: All 14 tokens match between design-tokens.json and tokens.css, including colours, spacing, radius and te
+   typed    PASS         PASS: System-backed colours, sizes and spacing use tokens. Literal border widths, artwork dimensions and page 
+   artwork  PASS         PASS: page.html uses the supplied files directly. The 320×80 logo renders at its 160×40 master size with its 4
+   parts    PASS         PASS: Both pages use components.css directly for library parts, without hand-built substitutes. Totals: 11 che
 
 codex: each fault copy
    sizes    own check FAIL         PROVEN   other checks failing: ['records']
@@ -22,7 +22,7 @@ codex: each fault copy
    drift    own check FAIL         PROVEN   other checks failing: ['records']
    artwork  own check FAIL         PROVEN   other checks failing: none
    typed    own check FAIL         PROVEN   other checks failing: ['checks']
-   names    own check FAIL         PROVEN   other checks failing: ['records', 'checks', 'roles']
-   parts    own check FAIL         PROVEN   other checks failing: ['checks']
+   names    own check FAIL         PROVEN   other checks failing: ['records', 'checks']
+   parts    own check FAIL         PROVEN   other checks failing: ['checks', 'states']
 
-codex: 11 of 11 checks proven · clean sample not passing: none · false alarms on fault copies: 9
+codex: 11 of 11 checks proven · clean sample not passing: none · other checks also failing on fault copies: 9

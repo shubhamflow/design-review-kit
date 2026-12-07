@@ -1,9 +1,11 @@
-# Scores the proof runs: python3 -I proof/score_proof.py claude|codex
+# Scores the proof runs and writes proof/score-<ai>.txt: python3 -I proof/score_proof.py claude|codex
 # A check is proven when its fault copy FAILS it and the clean sample PASSES it. Other checks failing on a fault copy
-# are counted as false alarms. A run that cannot be read is reported, never scored as a pass.
+# are listed, not judged: read each one to tell a true consequence of the fault from a false alarm. A run that cannot
+# be read is reported, never scored as a pass.
 import json, sys, os, re
 here = os.path.dirname(os.path.abspath(__file__)); ai = sys.argv[1]; res = f"{here}/results-{ai}"
-KEYS = ["sizes", "records", "checks", "taste", "roles", "states", "access", "drift", "artwork", "typed", "names", "parts"]
+KEYS = ["records", "checks", "sizes", "states", "roles", "taste", "access", "names", "drift", "typed", "artwork", "parts"]
+out = []; print = lambda s="": out.append(str(s))   # every line goes to the score file as well as the screen
 faults = [f["check"] for f in json.load(open(f"{here}/faults.json"))]
 def read(name):
     p = f"{res}/{name}.raw"
@@ -27,4 +29,5 @@ for f in faults:
     print(f"   {f:8} own check {own:12} {'PROVEN' if ok else 'NOT PROVEN'}   other checks failing: {others or 'none'}")
     if not ok: print(f"            said: {o[f][:160]}")
 cf = [k for k in KEYS if k != "taste" and verdict(clean[k]) != "PASS"]
-print(f"\n{ai}: {proven} of {len(faults)} checks proven · clean sample not passing: {cf or 'none'} · false alarms on fault copies: {alarms}")
+print(f"\n{ai}: {proven} of {len(faults)} checks proven · clean sample not passing: {cf or 'none'} · other checks also failing on fault copies: {alarms}")
+open(f"{here}/score-{ai}.txt", "w").write("\n".join(out) + "\n"); __builtins__.print("\n".join(out))

@@ -11,7 +11,8 @@ const { chromium } = require('playwright'); const path = require('path'); const 
       await p.goto('file://' + path.resolve(dir, file)); await p.waitForTimeout(150);
       const name = path.join(dir, 'screens', `${file.replace('.html', '')}-${w}${win ? 'x' + h : ''}.png`);
       if (win) { await p.screenshot({ path: name }); await ctx.close(); continue; }   // the first screen of a short window, as it opens
-      // exactly what a window that wide shows, scrolled top to bottom: anything past the right edge is cut off, as a reader sees it
+      // the whole page at that width in one picture: the window is made as tall as the page (this sample uses no
+      // window-height units or sticky parts, so that changes nothing); anything past the right edge is cut off, as a reader sees it
       const tall = await p.evaluate(() => document.documentElement.scrollHeight);
       await p.setViewportSize({ width: w, height: tall });
       await p.screenshot({ path: name, clip: { x: 0, y: 0, width: w, height: tall } });

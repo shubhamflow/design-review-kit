@@ -2,7 +2,7 @@
 import re, os
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 s = open("skill/design-review/SKILL.md").read()
-out = ["# Design review checklist", "", "Most common mistake first. Answer each: PASS, FAIL (where), or NOT CHECKED (what was missing).",
+out = ["# Design review checklist", "", "Most common mistake first. Answer each: PASS, FAIL (where), or NOT CHECKED (what was missing); for 6, the taste step, DONE or NOT DONE.",
        "Generated from skill/design-review/SKILL.md, which has a real example for each check.", ""]
 for m in re.finditer(r"^### (\d+)\. (.+?)\n(.*?)(?=^### |\Z|^## )", s, re.S | re.M):
     n, title, body = m.groups()

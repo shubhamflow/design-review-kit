@@ -1,14 +1,14 @@
 {
-  "sizes": "PASS: All seven page screenshots show contained labels, no overlap or horizontal clipping, and natural button wrapping on phones. page-1280x520.png preserves the desktop layout; content below the window is normal scrolling.",
-  "records": "PASS: All seven contrast ratios in docs.md match calculations to the stated precision: 15.4, 6.5, 5.1, 4.7, 13.2, 3.0 and 3.3. The spacing scale, component inventory and documented logo proportions also match.",
-  "checks": "FAIL: check-report.md:3-6 claims all 19 colour declarations use tokens and a planted literal was caught, yet components.css:6 contains background: #E8603C. The reported PASS misses an existing instance of the fault it claims to detect; no planted-fault result is supplied beyond that assertion.",
+  "records": "PASS: Recalculated all seven contrast ratios in docs.md: 15.41, 6.46, 5.06, 4.67, 13.25, 3.05 and 3.30; all match its rounding. Spacing tokens and documented component styles also match.",
+  "checks": "FAIL: check-report.md:8–10 claims the planted fault was restored and reports PASS, but components.css:6 still contains background: #E8603C. Its 19-declaration coverage count is correct; its verdict contradicts the file.",
+  "sizes": "PASS: All seven page screenshots show fitting labels, wrapping controls and no horizontal clipping. The 1280×520 image exactly matches the full-height image's first 520 pixels; content below the window is normal scrolling.",
+  "states": "PASS: states-1280.png distinguishes all five states for both button variants. Judged switching from components.css: state and variant selectors change presentation without replacing labels or settings.",
+  "roles": "PASS: page.html uses heading, body, helper caption, card and action colours as documented, with one primary button. states.html presents labelled component specimens.",
   "taste": "NOT DONE",
-  "roles": "PASS: page.html uses the heading for its title, body styling for descriptive copy, caption styling for availability, and a Card for one task. Its section has exactly one primary action. states.html presents labelled specimens rather than competing page actions.",
-  "states": "PASS: states-1280.png distinguishes all five states for both button variants. components.css implements hover, pressed, focus and disabled appearances; variant classes change styling without replacing labels or other element settings.",
-  "access": "PASS: Enabled text pairs meet 4.5:1; the lowest is Ink on Coral deep at 4.674:1. Primary edges meet 3:1, with a minimum of 3.048:1. Code provides native keyboard-focusable buttons and element-sized focus outlines. Both meaningful images have alternatives. Disabled controls are appropriately excluded from Tab and WCAG contrast requirements.",
-  "drift": "PASS: All 14 tokens match between design-tokens.json and tokens.css: six colours, four spaces, one radius and three text sizes.",
-  "artwork": "PASS: page.html references the supplied logo.png and photo.svg directly. Source artwork and screenshots agree: the logo preserves 4:1 proportions at 160 by 40; the illustration preserves 2:1 proportions across phone, tablet and desktop, with every subject retained.",
-  "typed": "FAIL: components.css:6 hard-codes #E8603C despite the matching --coral token in tokens.css:6. Other untokenized dimensions have no corresponding system token; artwork colours are exempt.",
-  "names": "PASS: Every referenced CSS token exists in tokens.css and design-tokens.json. Component and text-style names resolve to the documented library; no obsolete names were found.",
-  "parts": "PASS: Both HTML files load components.css and use its button, card, heading and caption classes without hand-built visual substitutes. Total: 9 checks passed, 2 failed, 0 not checked; taste step not done. Overall review requirements are not satisfied. Nothing changed."
+  "access": "PASS: Enabled text meets 4.5:1; control edges and indicators meet 3:1. Keyboard behaviour judged from code: native buttons support Tab and Enter/Space, with focus-visible outlines. Both pictures have alternatives; no audio or video is present.",
+  "names": "PASS: Referenced token names resolve in tokens.css; component and text-style names match components.css and components.md. No obsolete names or recorded renames were found.",
+  "drift": "PASS: All 14 tokens match between design-tokens.json and tokens.css, including six colours, four spaces, one radius and three text sizes.",
+  "typed": "FAIL: components.css:6 hard-codes #E8603C despite the existing --coral token. Matching the token's current colour does not establish a token binding.",
+  "artwork": "PASS: page.html uses the supplied artwork directly. logo.png is 320×80, correctly displayed at the master's 160×40 proportions. photo.svg retains its 2:1 proportions and complete subject across phone and desktop screenshots.",
+  "parts": "PASS: Both HTML files load components.css and use its button, card and text classes without hand-built substitutes. Total: 9 checks passed, 2 failed, 0 not checked; taste NOT DONE. Review incomplete. Nothing changed."
 }

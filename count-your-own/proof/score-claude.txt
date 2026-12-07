@@ -1,0 +1,3 @@
+claude: mistake or none right 24 of 24 · known mistakes found by kind 18 of 19 (17 kinds) · who made/caught 3 of 3
+   MISS 2026-03-05: expected kind size, got ['check', 'raw_value']
+   extra 2026-03-05: also ['raw_value']

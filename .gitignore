@@ -6,3 +6,6 @@ node_modules/
 .DS_Store
 runs.txt
 log-*.txt
+package.json
+package-lock.json
+tools/checklist-preview.png
